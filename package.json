@@ -1,0 +1,23 @@
+{
+  "name": "sheetmahjong",
+  "version": "0.1.0",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "simulate": "node --experimental-strip-types scripts/simulate.ts"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/google-apps-script": "^2.0.16",
+    "@types/node": "^24.19.4",
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

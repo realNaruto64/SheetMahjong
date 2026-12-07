@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "scenarios": {
+    "smoke": {
+      "description": "東風と半荘を各1件ローカル実行し、通信モックで再同期する",
+      "steps": [
+        {
+          "do": "run",
+          "argv": ["node", "--experimental-strip-types", "scripts/simulate.ts", "2"],
+          "contains": "{\"matches\":2,\"hands\":14,\"discards\":843,\"wins\":7,\"exhaustive\":7,\"aborts\":0,",
+          "state": "局進行の不変条件を確認"
+        },
+        {
+          "do": "run",
+          "argv": ["node", "node_modules/vitest/vitest.mjs", "run", "tests/integration/gas-probe.test.ts"],
+          "state": "通信モックの再同期を確認"
+        }
+      ]
+    }
+  }
+}

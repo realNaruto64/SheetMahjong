@@ -1,0 +1,9 @@
+/node_modules/
+/dist/
+.clasp*.json
+.clasprc*
+.env*
+/coverage/
+/.verify/
+/.agents/skills/
+/.claude/skills/
